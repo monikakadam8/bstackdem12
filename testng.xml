@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="StackDemo Test Suite">
+
+	<listeners>
+		<listener class-name="utils.ExtentListener" />
+	</listeners>
+
+	<test name="Smoke Tests">
+
+		<classes>
+			<class name="tests.LoginTest" />
+			<class name="tests.AddToCartTest" />
+			<class name="tests.CheckoutTest" />
+		</classes>
+
+	</test>
+
+</suite>
